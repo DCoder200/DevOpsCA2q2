@@ -1,5 +1,14 @@
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.sh' # Only triggers if an SH file is added or modified
 
-
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  
 jobs:
   ci-bash:
     runs-on: ubuntu-latest

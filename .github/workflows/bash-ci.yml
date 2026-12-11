@@ -1,3 +1,5 @@
+name: devops ca2 bash
+
 on:
   push:
     branches: [ BASH-CI ]

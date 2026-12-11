@@ -1,1 +1,1 @@
-echo ca2 bash CI sw from Pearse
+echo "ca2 bash CI sw from Pearse"
